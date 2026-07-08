@@ -7,5 +7,5 @@ int main(){
     //the 'printf' function is used to print string "Hello World"tothe operating system.
     return 0;
     //this line termintes the "main" function and return the value '0' to the oprating system.
-    //typically indicate that the program the executed successfully.
+    //typically indicate that the program the executed successfully
 }
